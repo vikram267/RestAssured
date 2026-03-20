@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="RestAssured.TestExample">
+      <class name="RestAssured.TestExamples2">
         <methods>
-          <include name="test1"/>
+          <include name="patchTest"/>
         </methods>
-      </class> <!-- RestAssured.TestExample -->
+      </class> <!-- RestAssured.TestExamples2 -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
