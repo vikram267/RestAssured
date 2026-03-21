@@ -2,12 +2,12 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-03-20T20:58:45 IST" name="Default suite" finished-at="2026-03-20T20:58:50 IST" duration-ms="5296">
+  <suite started-at="2026-03-21T17:22:34 IST" name="Default suite" finished-at="2026-03-21T17:22:39 IST" duration-ms="5249">
     <groups>
     </groups>
-    <test started-at="2026-03-20T20:58:45 IST" name="Default test" finished-at="2026-03-20T20:58:50 IST" duration-ms="5296">
+    <test started-at="2026-03-21T17:22:34 IST" name="Default test" finished-at="2026-03-21T17:22:39 IST" duration-ms="5249">
       <class name="RestAssured.TestExamples2">
-        <test-method signature="patchTest()[pri:0, instance:RestAssured.TestExamples2@2f9f7dcf]" started-at="2026-03-20T20:58:45 IST" name="patchTest" finished-at="2026-03-20T20:58:50 IST" duration-ms="5194" status="PASS">
+        <test-method signature="patchTest()[pri:0, instance:RestAssured.TestExamples2@2f9f7dcf]" started-at="2026-03-21T17:22:34 IST" name="patchTest" finished-at="2026-03-21T17:22:39 IST" duration-ms="5163" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- patchTest -->
