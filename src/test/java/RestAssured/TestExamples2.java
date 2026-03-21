@@ -19,24 +19,30 @@ public class TestExamples2 {
 		 baseURI ="https://reqres.in/api";	
 		 
 		 HashMap<String,Object> map = new HashMap<>();
-		 map.put("name", "Vikram");
-		 map.put("job", "QA Analyst");
+		 map.put("name", "Vijay");
+		 map.put("job", "DEV");
+		 map.put("id", "46");
+		 map.put("createdAt", equalTo("2026-03-21T10:20:30.123Z"));
 		 
 		 JSONObject json = new JSONObject(map);
 		 
-		 given()
+		 Response response =	
+				 given()
 		    .header("x-api-key", "reqres_05830fc434124f668f1ded891c2e4c44")
 		    .contentType(ContentType.JSON)
 		    .accept(ContentType.JSON)
-		    .body("{\"name\":\"Vijay\",\"job\":\"DEV\"}")
+		    .body(json.toJSONString())
 		.when()
-		    .post("/users")
-		.then()
-		    .statusCode(201)
+		    .put("/users/2");
+		 response.prettyPrint();
+		 response.then()
+		    .statusCode(200)
 		    .body("name", equalTo("Vijay"))
 		    .body("job", equalTo("DEV"))
 		    .body("id", notNullValue())
-		    .body("createdAt", notNullValue())
-		    .log().all();
+		    .body("createdAt", notNullValue());
+		 
+		 
+		    
 		 
 }}
